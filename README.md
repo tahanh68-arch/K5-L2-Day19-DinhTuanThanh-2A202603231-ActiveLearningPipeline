@@ -1,5 +1,7 @@
 # Day 19 · Active learning: tự xây model phát hiện xe và người
 
+Kết quả bài làm: [báo cáo](REPORT.md), [bảng so sánh](results/summary.md), [model cuối](models/final.pt) và [hướng dẫn chạy trên máy](docs/RUN_LOCAL.md).
+
 **K5 L2 · Bài cá nhân · 240 phút · 100 điểm**
 
 Bạn sẽ gán nhãn một bộ test cố định, chọn ảnh và huấn luyện YOLO26. Sau vòng đầu, model chọn những ảnh mà nó dự đoán kém chắc chắn để bạn kiểm và sửa nhãn. Cuối bài, bạn so sánh các vòng trên cùng bộ test.
